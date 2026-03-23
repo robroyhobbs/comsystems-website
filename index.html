@@ -62,21 +62,34 @@
         height: 70px;
       }
       .logo {
-        font-size: 1.4rem;
-        font-weight: 900;
-        color: var(--primary);
+        display: flex;
+        align-items: center;
         text-decoration: none;
-        letter-spacing: 1px;
-        text-transform: uppercase;
       }
-      .logo span {
-        color: var(--secondary);
+      .logo img {
+        height: 36px;
+        width: auto;
       }
       .nav-links {
         display: flex;
         gap: 28px;
         list-style: none;
         align-items: center;
+      }
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        cursor: pointer;
+        padding: 8px;
+      }
+      .mobile-menu-btn svg {
+        width: 24px;
+        height: 24px;
+        stroke: var(--primary);
+        fill: none;
+        stroke-width: 2;
+        stroke-linecap: round;
       }
       .nav-links a {
         text-decoration: none;
@@ -779,6 +792,9 @@
         .nav-links {
           display: none;
         }
+        .mobile-menu-btn {
+          display: block;
+        }
         .svc-grid,
         .why-grid,
         .perf-grid {
@@ -806,16 +822,8 @@
     <!-- NAV -->
     <nav>
       <div class="container nav-inner">
-        <a
-          href="#"
-          class="logo"
-          style="display: flex; align-items: center; text-decoration: none"
-        >
-          <img
-            src="../brand-assets/com-systems-logo.svg"
-            alt="COM Systems Inc"
-            style="height: 40px; width: auto"
-          />
+        <a href="#" class="logo">
+          <img src="brand-assets/com-systems-real-logo.png" alt="COM Systems Inc" />
         </a>
         <ul class="nav-links">
           <li><a href="#services">Capabilities</a></li>
@@ -824,6 +832,9 @@
           <li><a href="#why">Why Us</a></li>
           <li><a href="#contact" class="nav-cta">Contact Us</a></li>
         </ul>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
       </div>
     </nav>
 
@@ -1422,9 +1433,9 @@
             style="display: flex; align-items: center; text-decoration: none"
           >
             <img
-              src="../brand-assets/com-systems-logo.svg"
+              src="brand-assets/com-systems-real-logo.png"
               alt="COM Systems Inc"
-              style="height: 28px; width: auto; filter: brightness(0) invert(1)"
+              style="height: 28px; width: auto; filter: brightness(10)"
             />
           </a>
           <div class="footer-mid">
