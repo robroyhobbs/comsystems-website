@@ -1,0 +1,21 @@
+/* COM Systems Inc — Brand Colors
+ * Reference: BRAND_GUIDE.md
+ * Usage: Import into any web project or reference for design tools
+ */
+
+:root {
+  /* Primary Brand Colors */
+  --com-navy: #003366;        /* Headers, headings, logo text */
+  --com-dark-slate: #1A1A2E;  /* Dark backgrounds, document headers */
+  --com-cyan: #00A3E0;        /* Accents, highlights, CTAs */
+
+  /* Extended Palette */
+  --com-white: #FFFFFF;
+  --com-light-gray: #F5F7FA;
+  --com-medium-gray: #6B7280;
+  --com-success: #059669;
+  --com-alert: #DC2626;
+
+  /* Typography */
+  --com-font-primary: 'Calibri', 'Arial', 'Helvetica', sans-serif;
+}

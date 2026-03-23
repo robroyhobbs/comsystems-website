@@ -1,0 +1,31 @@
+{
+  "company": "COM Systems Inc",
+  "colors": {
+    "primary": "#003366",
+    "secondary": "#1A1A2E",
+    "accent": "#00A3E0",
+    "white": "#FFFFFF",
+    "light_gray": "#F5F7FA",
+    "medium_gray": "#6B7280",
+    "success": "#059669",
+    "alert": "#DC2626"
+  },
+  "typography": {
+    "font_family": "Calibri",
+    "fallback": "Arial, Helvetica, sans-serif",
+    "headings": {
+      "h1": { "size": "28-32px", "weight": 700 },
+      "h2": { "size": "22-24px", "weight": 700 },
+      "h3": { "size": "18-20px", "weight": 600 },
+      "body": { "size": "14-16px", "weight": 400 }
+    }
+  },
+  "document": {
+    "header_text": "COM Systems Inc",
+    "footer_text": "Confidential — COM Systems Inc. | SDVOSB Certified | www.thecomsystems.com"
+  },
+  "logo": {
+    "svg": "com-systems-logo.svg",
+    "png": "com-systems-logo.png"
+  }
+}
